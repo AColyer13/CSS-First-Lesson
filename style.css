@@ -1,0 +1,29 @@
+h1 {
+  color: darkblue;
+  text-align: center;
+}
+
+p {
+  color: green;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.container {
+  background-color: rgb(150, 158, 148);
+  padding: 20px;
+  border: 1px solid black;
+}
+
+body {
+  background-color: beige;
+  font-family: Arial, sans-serif;
+}
+
+css a:hover {
+  color: green;
+}
+
+css input:focus {
+  border: 2px solid blue;
+}

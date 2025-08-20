@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: rgb(0, 0, 0);
+}
+header, nav, main, aside, footer {
+  padding: 20px;
+  color: rgb(206, 197, 197);
+}
+.header {
+  background-color: darkblue;
+}
+.navbar {
+  background-color: darkcyan;
+}
+.content {
+  background-color: darkgreen;
+  flex: 3;
+}
+.sidebar {
+  background-color: darkred;
+  flex: 1;
+}
+.footer {
+  background-color: darkslategray;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+main {
+  display: flex;
+  flex: 1;
+}

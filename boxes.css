@@ -1,0 +1,19 @@
+.container {
+  width: 100%;
+}
+
+.left-column {
+  float: left;
+  width: 25%;
+  background-color: #cd9191;
+  padding: 20px;
+  float: left;
+}
+
+.right-column {
+  float: right;
+  width: 25%;
+  background-color: #cda8a8;
+  padding: 20px;
+  float: right;
+}
